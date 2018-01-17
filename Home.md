@@ -22,6 +22,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 
 - It'd be nice if kubeadm shipped and "Just worked" on CL, this would need upstream kubeadm work. 
 - minikube in `cloud-native-basic` would be awesome
+  - It'd be awesome if it launched a clearcontainer instead of using a virtualbox backend thing.
 - I need to investigate this more. https://github.com/jessfraz/k8s-snowflake
 
 ## Stuff you're going to have to give up or work around
