@@ -1,6 +1,6 @@
 ## Using Clear Linux as an everyday devops/cloudnative/kubernetes client (on a NUC)
 
-Personal wishlist/ for clear linux as a client. 
+Personal wishlist for clear linux as a client. Just works on my X1 Carbon and X230, NUC, and home built 6700k build. 
 
 ### What makes it awesome
 
@@ -14,7 +14,8 @@ Personal wishlist/ for clear linux as a client.
 - I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea?
 - It'd be nice to ship gnome-software with flathub preconfigured. 
 - snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). 
-
+- Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work. 
+  - If this can work on the new Intel CPUs with AMD video, omg, I would buy that. 
 
 ## Server Stuff
 
