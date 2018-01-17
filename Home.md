@@ -6,7 +6,8 @@ Personal wishlist for clear linux as a client. Just works on my X1 Carbon and X2
 
 - Auto updating, sometimes multiple times per day. Core is small and tightly scoped so there's not much to break. haven't had a bad kernel or wireless regression in the 8 months I've been trying it. Though tbh all my laptops are intel only so I would hope that all works. 
 - Can add all the cloud tools I want for the public clouds and they stay up to date. 
-- flatpaks for stuff that is out of scope for the core os. This lets me run everything else I need for work (slack, vscode/atom, etc.) 
+- flatpaks for stuff that is out of scope for the core os. This lets me run everything else I need for work (slack, vscode/atom, etc.) Most of the client stuff you'd want from a distro is available.
+- For server stuff, all containers, all the time .... yeeeaaaaaaaah.
 
 ### Nice to have
 
