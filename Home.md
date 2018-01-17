@@ -1,6 +1,6 @@
 ## Using Clear Linux as an everyday devops/cloudnative/kubernetes client (on a NUC)
 
-Personal wishlist for clear linux as a client. Just works on my X1 Carbon and X230, NUC, and home built 6700k build. 
+Personal notes for clear linux as a client. Just works on my X1 Carbon and X230, NUC, and home built 6700k build. 
 
 ### What makes it awesome
 
