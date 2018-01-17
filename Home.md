@@ -16,7 +16,8 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 - snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store. 
 - Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work. 
   - If this can work on the new Intel CPUs with AMD video [Hades Canyon NUC](http://www.zdnet.com/article/ces-2018-intel-unveils-hades-canyon-nuc-vr-mini-pc/) that would be an awesome desktop machine. 
-- Had to build `synergy-core` from source as it's not available in swupd or a flatpak. 
+- Had to build `synergy-core` from source as it's not available in swupd or a flatpak.
+- Arc theme is awesome, Moka is good, but wish they'd ship the pure upstream firefox icon, at first I wasn't sure I was getting an upstream experience. It's not hard to check but it's nice to know right away I'm getting firefox firefox. 
 
 ## Tips
 
