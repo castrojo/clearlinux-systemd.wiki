@@ -23,3 +23,10 @@ Personal wishlist for clear linux as a client. Just works on my X1 Carbon and X2
 - It'd be nice if kubeadm shipped and "Just worked" on CL, this would need upstream kubeadm work. 
 - minikube in `cloud-native-basic` would be awesome
 - I need to investigate this more. https://github.com/jessfraz/k8s-snowflake
+
+## Stuff you're going to have to give up or work around
+
+- Chrome - Moved back to firefox with the new improvements anyway. 
+- Zoom - tried this in a container, didn't really work. 
+- OBS - needs a flatpak.
+- GNOME Extensions - the popular ones can be easily built, but missing a nice GUI way to browse and install extensions, looks like they added a package recently to make extensions.gnome.org, need to investigate. 
