@@ -1,6 +1,6 @@
 ## Using Clear Linux as an everyday devops/cloudnative/kubernetes client
 
-Personal notes for clear linux as a client. Just works on my X1 Carbon and X230, NUC, and home built 6700k build. 
+Personal notes for clear linux as a client. Just works on my X1 Carbon and X230, NUC, and home built 6700k build with a fix (see below)
 
 ### What makes it awesome
 
@@ -36,3 +36,4 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 - Zoom - tried this in a container, didn't really work. 
 - OBS - needs a flatpak.
 - GNOME Extensions - the popular ones can be easily built, but missing a nice GUI way to browse and install extensions, looks like they added a package recently to make extensions.gnome.org, need to investigate. 
+- Skylake CPUs might lock up when linux tries to powersave, had to install with these options, which you can tack on in the installer and the machine with install it with these flags and persist them after install: https://gist.github.com/wmealing/2dd2b543c4d3cff6cab7
