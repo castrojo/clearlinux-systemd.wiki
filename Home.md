@@ -16,8 +16,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 - It'd be nice to ship gnome-software with flathub preconfigured. 
 - snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). 
 - Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work. 
-  - If this can work on the new Intel CPUs with AMD video, omg, I would buy that. 
-
+  - If this can work on the new Intel CPUs with AMD video [Hades Canyon NUC](http://www.zdnet.com/article/ces-2018-intel-unveils-hades-canyon-nuc-vr-mini-pc/) that would be an awesome desktop machine. 
 ## Server Stuff
 
 - It'd be nice if kubeadm shipped and "Just worked" on CL, this would need upstream kubeadm work. 
