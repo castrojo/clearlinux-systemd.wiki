@@ -13,9 +13,10 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 
 - I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea?
 - It'd be nice to ship gnome-software with flathub preconfigured. 
-- snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). 
+- snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store. 
 - Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work. 
   - If this can work on the new Intel CPUs with AMD video [Hades Canyon NUC](http://www.zdnet.com/article/ces-2018-intel-unveils-hades-canyon-nuc-vr-mini-pc/) that would be an awesome desktop machine. 
+- Had to build `synergy-core` from source as it's not available in swupd or a flatpak. 
 
 ## Tips
 
