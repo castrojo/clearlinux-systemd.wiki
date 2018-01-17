@@ -1,0 +1,23 @@
+## Using Clear Linux as an everyday devops/cloudnative/kubernetes client (on a NUC)
+
+Personal wishlist/ for clear linux as a client. 
+
+### What makes it awesome
+
+- Auto updating, sometimes multiple times per day. Core is small and tightly scoped so there's not much to break. haven't had a bad kernel or wireless regression in the 8 months I've been trying it. Though tbh all my laptops are intel only so I would hope that all works. 
+- Can add all the cloud tools I want for the public clouds and they stay up to date. 
+- flatpaks for stuff that is out of scope for the core os. This lets me run everything else I need for work (slack, vscode/atom, etc.) 
+
+### Nice to have
+
+- I set up a flatpak.service and .timer to auto update my apps every day, I figure if the OS is doing it, might as well have the apps do it. yolo.
+- I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea?
+- It'd be nice to ship gnome-software with flathub preconfigured. 
+- snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). 
+
+
+## Server Stuff
+
+- It'd be nice if kubeadm shipped and "Just worked" on CL, this would need upstream kubeadm work. 
+- minikube in `cloud-native-basic` would be awesome
+- I need to investigate this more. https://github.com/jessfraz/k8s-snowflake
