@@ -27,7 +27,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 
 ## Server Stuff
 
-- It'd be nice if kubeadm shipped and "Just worked" on CL, this would need upstream kubeadm work. 
+- It'd be nice if kubeadm "Just worked" on CL, this would need upstream kubeadm work I think, haven't had time to investigate why init fails, maybe just a bug?  
   - Already ships Cockpit!
   - If it was all wired together ootb it'd be a nice k8s homelab that could Just work on a NUC ootb. Then just add more NUCs with kubeadm to grow.
   - How come no one sells NUCs with clear linux preinstalled? "KuberNUCes home lab" with clearlinux and all this preinstalled. Orange Boxes are expensive/overkill. Maybe we can talk to someone at SimplyNUC or one of the other small vendors? Maybe the CNCF can help? 
