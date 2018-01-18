@@ -44,6 +44,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 - Chrome - Moved back to firefox with the new improvements anyway. 
 - Zoom - tried this in a container, didn't really work. 
 - OBS - needs a flatpak.
+- Slack - links from slack don't autoopen in firefox, I think that's a flatpak thing though.
 - Some internet video doesn't work, ff needs h264 I guess? Not really a problem for me since work machines just need youtube to work. 
 - GNOME Extensions - the popular ones can be easily built, but missing a nice GUI way to browse and install extensions, looks like they added a package recently to make extensions.gnome.org, need to investigate. 
 - Skylake CPUs might lock up when linux tries to powersave, had to install with these options, which you can tack on in the installer and the machine with install it with these flags and persist them after install: https://gist.github.com/wmealing/2dd2b543c4d3cff6cab7
