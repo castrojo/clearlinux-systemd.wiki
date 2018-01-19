@@ -38,6 +38,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
   - It'd be awesome if it launched a clearcontainer instead of using a virtualbox backend thing.
 - `rkt` would be great to add to one of the cloud bundles
 - I need to investigate this more. https://github.com/jessfraz/k8s-snowflake
+- Newer NUCs ship with Optane, it'd be nice to pair that with a 2.5 inch drive and `bcache`
 
 ## Stuff you're going to have to give up or work around
 
