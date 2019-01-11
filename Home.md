@@ -58,7 +58,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
     - Compositor works fine, games/windows launch fullscreen - console-like success!
     - Modeswitch library in /usr/bin/steamos-session doesn't work 
     - Can't get steam to recognize hdmi audio out for this.
-  - Just running BPM from the desktop session, sound works fine. There's gotta be a way to get hdmi out sound working! 
+  - Just running BPM from the desktop session, sound works fine. There's gotta be a way to get hdmi out sound working in the dedicated steam session! (Tried all sorts of flags to the steam flatpak)
   - No need to bother grabbing the plymouth artwork, boots too fast anyway. 
   - For steam controller I had to manually add the udev rules and make sure to load the uinput module on boot.
   - Shutdown/reboot from the steam menus doesn't work, I think this has something to do with configuring logind.
