@@ -11,10 +11,9 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 
 ### Nice to have
 
-- I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea?
+- I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea? (Feature request sent to distro) 
 - ~~It'd be nice to ship gnome-software with flathub preconfigured.~~ They do this now!
 - ~~snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store.~~ This isn't going to happen 
-- ~~Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work.~~ Done, they ship full mesa stack, my Intel machine with an AMD RX580 machine just works with clear, just install the steam flatpak and game on the entire free stack, quite cool.
   - If this can work on the new Intel CPUs with AMD video [Hades Canyon NUC](http://www.zdnet.com/article/ces-2018-intel-unveils-hades-canyon-nuc-vr-mini-pc/) that would be an awesome desktop machine. 
 - ~~Had to build `synergy-core` from source as it's not available in swupd or a flatpak.~~ They ship a synergy pundle now
 - Arc theme is awesome, Moka is good, but wish they'd ship the pure upstream firefox icon, at first I wasn't sure I was getting an upstream experience. It's not hard to check but it's nice to know right away I'm getting firefox firefox. 
@@ -35,9 +34,10 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
   - k8s developers would love the aggressive update schedule. Or would they? 
 - minikube in `cloud-native-basic` would be awesome
   - It'd be awesome if it launched a clearcontainer instead of using a virtualbox backend thing.
-- `rkt` would be great to add to one of the cloud bundles
+- ~~`rkt` would be great to add to one of the cloud bundles~~ I don't need this anymore. 
 - I need to investigate this more. https://github.com/jessfraz/k8s-snowflake
 - Newer NUCs ship with Optane, it'd be nice to pair that with a 2.5 inch drive and `bcache`
+  - bcache needs a patch (PR upstream from a distro dev) to work on newer gcc's, works awesome with nvm-e drive. 
 
 ## Stuff you're going to have to give up or work around
 
@@ -48,3 +48,17 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 - Some internet video doesn't work, ff needs h264 I guess? Not really a problem for me since work machines just need youtube to work. 
 - ~~GNOME Extensions - the popular ones can be easily built, but missing a nice GUI way to browse and install extensions, looks like they added a package recently to make extensions.gnome.org, need to investigate.~~ With gnome-software included you can now browse the addons from there and install them.  
 - Skylake CPUs might lock up when linux tries to powersave, had to install with these options, which you can tack on in the installer and the machine with install it with these flags and persist them after install: https://gist.github.com/wmealing/2dd2b543c4d3cff6cab7
+
+## Out of Scope crazy I am trying
+
+- ~~Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work.~~ Done, they ship full mesa stack just install the steam flatpak and game on the entire free stack, quite cool.
+- Was able to successfully build a "clearlinux steam machine" with an i7-6700/RX 580
+  - Mesa and Kernel are aggressively up to date, makes it nice.
+  - Witcher 3, Batman Arkham Origins, and a bunch of games work fine with Proton.
+  - Built SteamOS's compositor and made a dedicated session in gdm to autologin
+    - Compositor works fine, games/windows launch fullscreen - console-like success!
+    - Modeswitch library in /usr/bin/steamos-session doesn't work 
+    - Can't get steam to recognize hdmi audio out for this.
+  - Just running BPM from the desktop session, sound works fine. 
+  - Shutdown/reboot from the steam menus doesn't work, I think this has something to do with configuring logind.
+  - swupd updates in the background, no need for me to care about OS-level updates, since it's a "console" it's naturally rebooting often enough for me to end up on a new kernel. 
