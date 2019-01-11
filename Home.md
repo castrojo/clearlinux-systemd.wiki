@@ -12,11 +12,11 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 ### Nice to have
 
 - I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea?
-- It'd be nice to ship gnome-software with flathub preconfigured. 
-- snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store. 
-- Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work. 
+- ~~It'd be nice to ship gnome-software with flathub preconfigured.~~ They do this now!
+- ~~snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store.~~ This isn't going to happen 
+- ~~Ship the nouveau stuff? I have some builds with nvidia cards and it'd be nice to just work.~~ Done, they ship full mesa stack, my Intel machine with an AMD RX580 machine just works with clear, just install the steam flatpak and game on the entire free stack, quite cool.
   - If this can work on the new Intel CPUs with AMD video [Hades Canyon NUC](http://www.zdnet.com/article/ces-2018-intel-unveils-hades-canyon-nuc-vr-mini-pc/) that would be an awesome desktop machine. 
-- Had to build `synergy-core` from source as it's not available in swupd or a flatpak.
+- ~~Had to build `synergy-core` from source as it's not available in swupd or a flatpak.~~ They ship a synergy pundle now
 - Arc theme is awesome, Moka is good, but wish they'd ship the pure upstream firefox icon, at first I wasn't sure I was getting an upstream experience. It's not hard to check but it's nice to know right away I'm getting firefox firefox. 
    - Sam Hewitt did the Moka theme, he's done lots of work for different distros and is very approachable, I wonder what feedback he could give with a once over of the desktop. Find low hanging fruit that could make the experience better but not incur a maintenance cost to the developers. 
 
@@ -25,15 +25,14 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 
 - What changed today? https://download.clearlinux.org/current/RELEASENOTES
 - What changed today in more detail: https://github.com/clearlinux/clr-bundles/commits/master
-- I set up a flatpak.service and .timer to auto update my apps every day, I figure if the OS is doing it, might as well have the apps do it. yolo.
+- ~~I set up a flatpak.service and .timer to auto update my apps every day, I figure if the OS is doing it, might as well have the apps do it. yolo.~~ Since they ship with flathub now there's an option in gnome-software for apps to autoupdate, no need for this really. 
 
 ## Server Stuff
 
-- It'd be nice if kubeadm "Just worked" on CL, this would need upstream kubeadm work I think, haven't had time to investigate why init fails, maybe just a bug? I clearly need to dogfood this. 
+- ~~It'd be nice if kubeadm "Just worked" on CL, this would need upstream kubeadm work I think, haven't had time to investigate why init fails, maybe just a bug? I clearly need to dogfood this.~~ Engineer at Kubecon confirmed they have this working and plan on supporting it, awesome.
   - Already ships Cockpit!
-  - If it was all wired together ootb it'd be a nice k8s homelab that could Just work on a NUC ootb. Then just add more NUCs with kubeadm to grow.
-  - How come no one sells NUCs with clear linux preinstalled? "KuberNUCes home lab" with clearlinux and all this preinstalled. Orange Boxes are expensive/overkill. Maybe we can talk to someone at SimplyNUC or one of the other small vendors? Maybe the CNCF can help? 
-  - k8s developers would love the aggressive update schedule.  
+  - ~~If it was all wired together ootb it'd be a nice k8s homelab that could Just work on a NUC ootb. Then just add more NUCs with kubeadm to grow.~~ I need time to work on this but yes, clear + a NUC with kubeadm is totally doable.
+  - k8s developers would love the aggressive update schedule. Or would they? 
 - minikube in `cloud-native-basic` would be awesome
   - It'd be awesome if it launched a clearcontainer instead of using a virtualbox backend thing.
 - `rkt` would be great to add to one of the cloud bundles
@@ -43,9 +42,9 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 ## Stuff you're going to have to give up or work around
 
 - Chrome - Moved back to firefox with the new improvements anyway. 
-- Zoom - tried this in a container, didn't really work. 
-- OBS - needs a flatpak.
+- ~~Zoom - tried this in a container, didn't really work.~~ Now has a flatpak! 
+- ~~OBS - needs a flatpak.~~ Now has a flatpak!
 - Slack - links from slack don't autoopen in firefox, I think that's a flatpak thing though.
 - Some internet video doesn't work, ff needs h264 I guess? Not really a problem for me since work machines just need youtube to work. 
-- GNOME Extensions - the popular ones can be easily built, but missing a nice GUI way to browse and install extensions, looks like they added a package recently to make extensions.gnome.org, need to investigate. 
+- ~~GNOME Extensions - the popular ones can be easily built, but missing a nice GUI way to browse and install extensions, looks like they added a package recently to make extensions.gnome.org, need to investigate.~~ With gnome-software included you can now browse the addons from there and install them.  
 - Skylake CPUs might lock up when linux tries to powersave, had to install with these options, which you can tack on in the installer and the machine with install it with these flags and persist them after install: https://gist.github.com/wmealing/2dd2b543c4d3cff6cab7
