@@ -13,8 +13,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 
 - I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea? (Feature request sent to distro) 
 - ~~It'd be nice to ship gnome-software with flathub preconfigured.~~ They do this now!
-- ~~snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store.~~ This isn't going to happen 
-  - If this can work on the new Intel CPUs with AMD video [Hades Canyon NUC](http://www.zdnet.com/article/ces-2018-intel-unveils-hades-canyon-nuc-vr-mini-pc/) that would be an awesome desktop machine. 
+- ~~snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store.~~ This isn't going to happen.
 - ~~Had to build `synergy-core` from source as it's not available in swupd or a flatpak.~~ They ship a synergy pundle now
 - Arc theme is awesome, Moka is good, but wish they'd ship the pure upstream firefox icon, at first I wasn't sure I was getting an upstream experience. It's not hard to check but it's nice to know right away I'm getting firefox firefox. 
    - Sam Hewitt did the Moka theme, he's done lots of work for different distros and is very approachable, I wonder what feedback he could give with a once over of the desktop. Find low hanging fruit that could make the experience better but not incur a maintenance cost to the developers. 
@@ -59,6 +58,9 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
     - Compositor works fine, games/windows launch fullscreen - console-like success!
     - Modeswitch library in /usr/bin/steamos-session doesn't work 
     - Can't get steam to recognize hdmi audio out for this.
-  - Just running BPM from the desktop session, sound works fine. 
+  - Just running BPM from the desktop session, sound works fine. There's gotta be a way to get hdmi out sound working! 
+  - No need to bother grabbing the plymouth artwork, boots too fast anyway. 
+  - For steam controller I had to manually add the udev rules and make sure to load the uinput module on boot.
   - Shutdown/reboot from the steam menus doesn't work, I think this has something to do with configuring logind.
   - swupd updates in the background, no need for me to care about OS-level updates, since it's a "console" it's naturally rebooting often enough for me to end up on a new kernel. 
+  - Running out of excuses to not pick up that Hades Canyon NUC.
