@@ -63,4 +63,4 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
   - For steam controller I had to [manually add the udev rules](https://github.com/ValveSoftware/steam-devices) and make sure to load the uinput module on boot.
   - Shutdown/reboot from the steam menus doesn't work, I think this has something to do with configuring logind.
   - swupd updates in the background, no need for me to care about OS-level updates, since it's a "console" it's naturally rebooting often enough for me to end up on a new kernel. 
-  - Running out of excuses to not pick up that Hades Canyon NUC.
+  - ~~ Running out of excuses to not pick up that Hades Canyon NUC.~~ Got one. 💃 
