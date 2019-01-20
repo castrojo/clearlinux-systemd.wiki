@@ -11,7 +11,7 @@ Personal notes for clear linux as a client. Just works on my X1 Carbon and X230,
 
 ### Nice to have
 
-- I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea? (Feature request sent to distro) 
+- ~~I like that in containerlinux I can manage reboots for things like kernel updates, I wonder if locksmithd or whatever the equivalent is a good idea?~~ [Fixed!](https://github.com/clearlinux/distribution/issues/332) 
 - ~~It'd be nice to ship gnome-software with flathub preconfigured.~~ They do this now!
 - ~~snapd wouldn't be bad, there's some stuff in there I wouldn't mind (mailspring). Just connect both to the gnome-software thing and have one big-ole store.~~ This isn't going to happen.
 - ~~Had to build `synergy-core` from source as it's not available in swupd or a flatpak.~~ They ship a synergy pundle now
